@@ -12,6 +12,8 @@
     "generate:1year": "node generate_commit_history.js --months 12",
     "apply": "node apply_commits_node.js",
     "apply:dry-run": "node apply_commits_node.js --dry-run",
+    "push": "node auto_push.js",
+    "complete": "node complete_workflow.js",
     "test": "node test_generator.js",
     "start": "npm run generate && npm run apply:dry-run",
     "help": "node generate_commit_history.js --help"
@@ -35,4 +37,3 @@
   }
 }
 # chore(deps): add initial dependencies and package.json
-# chore(deps): update dependencies
