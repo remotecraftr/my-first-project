@@ -292,3 +292,4 @@ If this helped you create an awesome portfolio, give it a star! ⭐
 node complete_workflow.js --repo my-project --months 3 --public
 ```
 # chore(init): initialize project structure
+# docs(readme): add project documentation and setup guide
