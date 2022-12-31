@@ -1,0 +1,22 @@
+# Generated files
+commit_plan.json
+apply_commits.sh
+test_commit_plan.json
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# chore(init): initialize project structure
