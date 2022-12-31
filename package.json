@@ -1,0 +1,37 @@
+{
+  "name": "git-commit-history-generator",
+  "version": "1.0.0",
+  "description": "Generate realistic git commit history for full-stack projects",
+  "main": "generate_commit_history.js",
+  "scripts": {
+    "generate": "node generate_commit_history.js",
+    "generate:1month": "node generate_commit_history.js --months 1",
+    "generate:2months": "node generate_commit_history.js --months 2",
+    "generate:3months": "node generate_commit_history.js --months 3",
+    "generate:6months": "node generate_commit_history.js --months 6",
+    "generate:1year": "node generate_commit_history.js --months 12",
+    "apply": "node apply_commits_node.js",
+    "apply:dry-run": "node apply_commits_node.js --dry-run",
+    "test": "node test_generator.js",
+    "start": "npm run generate && npm run apply:dry-run",
+    "help": "node generate_commit_history.js --help"
+  },
+  "bin": {
+    "git-history-gen": "./generate_commit_history.js",
+    "git-history-apply": "./apply_commits_node.js"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "history",
+    "generator",
+    "portfolio",
+    "conventional-commits"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+# chore(deps): add initial dependencies and package.json
